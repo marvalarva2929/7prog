@@ -1,8 +1,7 @@
-Name: Joshua Vigel
 EID: jpv865
+Name: Joshua Vigel
 
-This program creates a library called tdmm which is a custom memory manager.
+This project is a memory allocator that includes both buddy and mixed allocation along with the regular 3 modes.
 
-It contains two functions, t_malloc and t_free. These functions are implemented using a LinkedList structure where each memory block contains a 32 byte header.
-
-To build the library, run ./build.sh. main.c contains functions that run trials that can be used by plot.py to build statistics graphs. 
+To run tests, run the my_tests.sh script.
+To get statistics, run the main.c file
