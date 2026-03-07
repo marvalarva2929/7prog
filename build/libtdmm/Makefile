@@ -57,10 +57,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/joshv/CS429/6prog
+CMAKE_SOURCE_DIR = /Users/joshv/CS429/7prog
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/joshv/CS429/6prog/build
+CMAKE_BINARY_DIR = /Users/joshv/CS429/7prog/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,14 +87,14 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	cd /Users/joshv/CS429/6prog/build && $(CMAKE_COMMAND) -E cmake_progress_start /Users/joshv/CS429/6prog/build/CMakeFiles /Users/joshv/CS429/6prog/build/libtdmm//CMakeFiles/progress.marks
-	cd /Users/joshv/CS429/6prog/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 libtdmm/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/joshv/CS429/6prog/build/CMakeFiles 0
+	cd /Users/joshv/CS429/7prog/build && $(CMAKE_COMMAND) -E cmake_progress_start /Users/joshv/CS429/7prog/build/CMakeFiles /Users/joshv/CS429/7prog/build/libtdmm//CMakeFiles/progress.marks
+	cd /Users/joshv/CS429/7prog/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 libtdmm/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/joshv/CS429/7prog/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /Users/joshv/CS429/6prog/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 libtdmm/clean
+	cd /Users/joshv/CS429/7prog/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 libtdmm/clean
 .PHONY : clean
 
 # The main clean target
@@ -103,22 +103,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /Users/joshv/CS429/6prog/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 libtdmm/preinstall
+	cd /Users/joshv/CS429/7prog/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 libtdmm/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /Users/joshv/CS429/6prog/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 libtdmm/preinstall
+	cd /Users/joshv/CS429/7prog/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 libtdmm/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /Users/joshv/CS429/6prog/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /Users/joshv/CS429/7prog/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 libtdmm/CMakeFiles/tdmm.dir/rule:
-	cd /Users/joshv/CS429/6prog/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 libtdmm/CMakeFiles/tdmm.dir/rule
+	cd /Users/joshv/CS429/7prog/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 libtdmm/CMakeFiles/tdmm.dir/rule
 .PHONY : libtdmm/CMakeFiles/tdmm.dir/rule
 
 # Convenience name for target.
@@ -127,7 +127,7 @@ tdmm: libtdmm/CMakeFiles/tdmm.dir/rule
 
 # fast build rule for target.
 tdmm/fast:
-	cd /Users/joshv/CS429/6prog/build && $(MAKE) $(MAKESILENT) -f libtdmm/CMakeFiles/tdmm.dir/build.make libtdmm/CMakeFiles/tdmm.dir/build
+	cd /Users/joshv/CS429/7prog/build && $(MAKE) $(MAKESILENT) -f libtdmm/CMakeFiles/tdmm.dir/build.make libtdmm/CMakeFiles/tdmm.dir/build
 .PHONY : tdmm/fast
 
 tdmm.o: tdmm.c.o
@@ -135,7 +135,7 @@ tdmm.o: tdmm.c.o
 
 # target to build an object file
 tdmm.c.o:
-	cd /Users/joshv/CS429/6prog/build && $(MAKE) $(MAKESILENT) -f libtdmm/CMakeFiles/tdmm.dir/build.make libtdmm/CMakeFiles/tdmm.dir/tdmm.c.o
+	cd /Users/joshv/CS429/7prog/build && $(MAKE) $(MAKESILENT) -f libtdmm/CMakeFiles/tdmm.dir/build.make libtdmm/CMakeFiles/tdmm.dir/tdmm.c.o
 .PHONY : tdmm.c.o
 
 tdmm.i: tdmm.c.i
@@ -143,7 +143,7 @@ tdmm.i: tdmm.c.i
 
 # target to preprocess a source file
 tdmm.c.i:
-	cd /Users/joshv/CS429/6prog/build && $(MAKE) $(MAKESILENT) -f libtdmm/CMakeFiles/tdmm.dir/build.make libtdmm/CMakeFiles/tdmm.dir/tdmm.c.i
+	cd /Users/joshv/CS429/7prog/build && $(MAKE) $(MAKESILENT) -f libtdmm/CMakeFiles/tdmm.dir/build.make libtdmm/CMakeFiles/tdmm.dir/tdmm.c.i
 .PHONY : tdmm.c.i
 
 tdmm.s: tdmm.c.s
@@ -151,7 +151,7 @@ tdmm.s: tdmm.c.s
 
 # target to generate assembly for a file
 tdmm.c.s:
-	cd /Users/joshv/CS429/6prog/build && $(MAKE) $(MAKESILENT) -f libtdmm/CMakeFiles/tdmm.dir/build.make libtdmm/CMakeFiles/tdmm.dir/tdmm.c.s
+	cd /Users/joshv/CS429/7prog/build && $(MAKE) $(MAKESILENT) -f libtdmm/CMakeFiles/tdmm.dir/build.make libtdmm/CMakeFiles/tdmm.dir/tdmm.c.s
 .PHONY : tdmm.c.s
 
 # Help Target
@@ -177,6 +177,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /Users/joshv/CS429/6prog/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /Users/joshv/CS429/7prog/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

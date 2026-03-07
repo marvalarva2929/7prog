@@ -1,0 +1,6 @@
+strategy,avg_utilization_pct,total_allocs,total_frees,final_system_bytes
+first_fit,23.2362,768,768,131222
+best_fit,23.2362,768,768,131222
+worst_fit,23.2362,768,768,131222
+buddy,25.5208,768,768,131072
+unknown,23.2362,768,768,131222

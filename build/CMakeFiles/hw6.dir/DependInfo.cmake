@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/joshv/CS429/6prog/main.c" "CMakeFiles/hw6.dir/main.c.o" "gcc" "CMakeFiles/hw6.dir/main.c.o.d"
+  "/Users/joshv/CS429/7prog/main.c" "CMakeFiles/hw6.dir/main.c.o" "gcc" "CMakeFiles/hw6.dir/main.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

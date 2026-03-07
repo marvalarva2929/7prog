@@ -1,4 +1,4 @@
-# Install script for directory: /Users/joshv/CS429/6prog/libtdmm
+# Install script for directory: /Users/joshv/CS429/7prog/libtdmm
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -40,6 +40,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/Users/joshv/CS429/6prog/build/libtdmm/install_local_manifest.txt"
+  file(WRITE "/Users/joshv/CS429/7prog/build/libtdmm/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

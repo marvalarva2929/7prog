@@ -1,3 +1,4 @@
+#pragma once
 #ifndef TDMM_H
 #define TDMM_H
 
@@ -8,6 +9,8 @@ typedef enum {
   FIRST_FIT,
   BEST_FIT,
   WORST_FIT,
+  BUDDY,
+  MIXED
 } alloc_strat_e;
 
 typedef struct Header {
@@ -17,10 +20,9 @@ typedef struct Header {
 } Header;
 
 typedef struct memList {
-	struct memList *next, *prev;
+	struct memList *next, *prev, *bnext, *bprev;
 	Header header;
 } memList;
-
 
 /**
  * Initializes the memory allocator with the given strategy.

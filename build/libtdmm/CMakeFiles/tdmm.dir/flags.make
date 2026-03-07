@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = 
 
-C_INCLUDES = -I/Users/joshv/CS429/6prog/libtdmm
+C_INCLUDES = -I/Users/joshv/CS429/7prog/libtdmm
 
 C_FLAGSarm64 = -std=gnu99 -arch arm64
 
